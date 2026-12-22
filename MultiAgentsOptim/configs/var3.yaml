@@ -1,0 +1,43 @@
+# Номер в журнале: 9. Вариант: 9 % 6 = 3. Трек A.
+variant: 3
+student_number: 9
+seed: 16
+
+fund:
+  buildings: 7
+  ordinary_buildings: 3
+  floors: 12
+  first_residential_floor: 2
+  rooms: [3, 2, 1, 2, 3]
+  ordinary_areas: [99, 61, 41, 61, 99]
+  elite_areas: [110, 72, 47, 72, 110]
+  corner_building: 7
+  corner_column: 0
+  corner_area: 140
+
+quotas:
+  total_area: 31700
+  # Первые три значения — примеры из методички, остальные выбраны в 70–90.
+  institutions:
+    - {name: ИДСТУ, staff: 83}
+    - {name: ИЗК, staff: 150}
+    - {name: ИСЗФ, staff: 300}
+    - {name: ИГ, staff: 80}
+    - {name: ИГХ, staff: 75}
+    - {name: ЛИН, staff: 85}
+    - {name: ИСЭМ, staff: 90}
+    - {name: ИрИХ, staff: 70}
+    - {name: СИФИБР, staff: 82}
+    - {name: ИФ ИЛФ, staff: 78}
+
+owners:
+  count: 256
+  restricted_buildings_probability: 0.6
+  preferred_buildings_count: 3
+  any_floor_probability: 0.6
+  floor_range_length: [2, 5]
+  room_values: [1, 2, 3]
+  room_weights: [4, 4, 2]
+  statuses: [doctor, candidate, director, other]
+  status_probabilities: [0.1, 0.2, 0.4, 0.3]
+  status_weights: [1.0, 0.8, 0.9, 0.5]

@@ -1,0 +1,72 @@
+# Общие seed алгоритмов; seed данных записан в data/var3.json.
+seed: 16
+
+lab1:
+  runs: 10
+  quota_bonus: 0.25
+  bid_step: 1
+  shading_min: 0.70
+  shading_max: 1.00
+  quick: {runs: 2}
+
+lab2:
+  runs: 10
+  # 1 начальная оценка + 10000 итераций по 5 оценок = 50001.
+  budget: 50001
+  trials: 5
+  tenures: [5, 10, 20]
+  aspiration: [false, true]
+  temperatures: [10, 100, 1000]
+  cooling: [0.90, 0.95, 0.99]
+  quick:
+    runs: 2
+    budget: 501
+    tenures: [5, 20]
+    aspiration: [true]
+    temperatures: [10, 100]
+    cooling: [0.95]
+
+lab3:
+  runs: 10
+  budget: 6000
+  populations: [30, 60, 120, 240]
+  mutations: [0.01, 0.05, 0.15]
+  crossovers: [0.6, 0.9]
+  elitism: [0, 0.01, 0.05]
+  memory: [0, 5]
+  quick:
+    runs: 2
+    budget: 240
+    populations: [30]
+    mutations: [0.05]
+    crossovers: [0.9]
+    elitism: [0, 0.05]
+    memory: [0, 5]
+
+lab4:
+  runs: 30
+  population: 30
+  iterations: 10000
+  tuning_runs: 10
+  tuning_population: 10
+  tuning_iterations: 20
+  quick:
+    runs: 2
+    population: 12
+    iterations: 60
+    tuning_runs: 2
+    tuning_population: 6
+    tuning_iterations: 3
+
+lab5:
+  runs: 10
+  budget: 6000
+  local_budget: 600
+  period: 100
+  quick: {runs: 2, budget: 401, local_budget: 60, period: 5}
+
+lab6:
+  runs: 10
+  budget: 20000
+  block: 50
+  quick: {runs: 2, budget: 301, block: 50}
